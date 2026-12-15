@@ -14,7 +14,16 @@ Photogrammetry · Drone-racing · PX4 Autonomous
 
 Hey there! Maverick is a drone project made by high-school students mainly for photogrammetry and fpv purposes. The drone is a compact FPV quadcopter with a topography-based custom frame and canopy. We use 2900 KV motors alongside a 1300 mAh battery, while the live-video is transmitted via a 5.8 GHz link using RadioMaster's module.
 
-## Bill of materials
+## Key Features
+- Custom Photogrammetry Engine — made using CPP to automate full pipeline from sparse to dense reconstruction.
+- Ardupilot/PX4 Integrable — could be integrated with Ardupilot or PX4 for autonomous ground-control vehicle
+
+## Getting started
+
+To build your own Maverick, start with the [Assembly guide](./docs/assembly_guides.md). 
+
+## Components
+The total approximate cost to make this drone is around 250-350$ USD, but it would entirely depend on the modules that you choose to pick for each part of the vehicle.
 
 | System | Parts |
 | :--- | :--- |
@@ -25,3 +34,17 @@ Hey there! Maverick is a drone project made by high-school students mainly for p
 | Radio | RadioMaster XR1 Nano Dual receiver |
 | Navigation & recovery | FlyFish M10 Mini GPS · VIFLY Finder Mini beeper |
 | Ground equipment | RadioMaster Pocket controller · Eachine ROTG02 USB video receiver |
+
+## Tools for assembly
+
+- 3D printer (if printing the frame and canopy yourself)
+- Soldering iron and flux-cored solder
+- Screwdrivers
+- Multimeter
+
+## Notes by the author
+
+This drone project is a DIY project that could be customized however you want it to be. We assembled the parts piece-by-piece not only to learn hands-on building experience, but also to passionately express our ideas as a creative being. 
+
+Copyright (c) 2026 Maverick-team
+Licensed under GNU GPL-3.0 License
